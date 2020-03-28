@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Yp7REmk.png)
+![](https://i.imgur.com/8oNsCrP.png)
 ---
 
 <p align="center">
