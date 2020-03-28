@@ -1,4 +1,4 @@
-![](https://i.imgur.com/XdC5WrH.png)
+![](https://i.imgur.com/8oNsCrP.png)
 ---
 
 <p align="center">
@@ -13,7 +13,7 @@ All you have to do to use the Rank Utility Sign is to type `[Rank]` as shown in 
 
 The Rank Utility Sign will let the player know what group(s) they are involved in by right-clicking the sign and the `/signutils rank` or `/signutils rank <player>` command will perform the same action.
 
-![](https://i.imgur.com/anIzRTI.png)
+![](https://i.imgur.com/IdOAcSl.png)
 
 ---
 
