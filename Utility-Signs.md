@@ -13,7 +13,7 @@ All you have to do to use the Rank Utility Sign is to type `[Rank]` as shown in 
 
 The Rank Utility Sign will let the player know what group(s) they are involved in by right-clicking the sign and the `/signutils rank` or `/signutils rank <player>` command will perform the same action.
 
-![](https://i.imgur.com/anIzRTI.png)
+!(https://i.imgur.com/anIzRTI.png)
 ---
 
 **Hey you!** More Utility Signs will be added in the future, it is up to you to submit a [feature request](https://github.com/RockinChaos/SignUtils/issues/new) asking for a specific utility to be implemented.
