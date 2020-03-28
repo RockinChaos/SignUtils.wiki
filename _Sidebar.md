@@ -9,6 +9,7 @@
 * [DevLog](https://github.com/RockinChaos/SignUtils/wiki/DevLog)
 * [Recent Changes](https://github.com/RockinChaos/SignUtils/wiki/Recent-Changes)
 * [Resolution Center](https://github.com/RockinChaos/SignUtils/wiki/Resolution-Center)
+* [Utility Signs](https://github.com/RockinChaos/SignUtils/wiki/Utility-Signs)
 * [Configurations](https://github.com/RockinChaos/SignUtils/wiki/Configurations)
   * [Config.yml](https://github.com/RockinChaos/SignUtils/wiki/Config.yml)
   * [Lang.yml](https://github.com/RockinChaos/SignUtils/wiki/Lang.yml)
