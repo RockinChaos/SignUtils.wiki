@@ -1,4 +1,4 @@
-![](https://i.imgur.com/7rOdaq5.png)
+![](https://i.imgur.com/8oNsCrP.png)
 ---
 
 **Index:**
