@@ -74,17 +74,15 @@ Forces the plugin to update to the latest version if a new version is found, a s
 ```
 ---
 #### `/signutils rank`
-**Description**:  
-Gives the specified custom item and the amount you specified to the player's inventory.
+**Description**: 
+Sends the executor the specified player's rank information.
 
 **Permission(s)**:
 * - [ ] `signutils.get`
 * - [ ] `signutils.get.others`
 
 **Argument(s)**:
-* `<item>` - The name of the item in the items.yml, this is the identifier, **NOT** the actual items custom name!
-* `<amount>` - The custom amount that you want to give the player, by default it will give the count defined in the items.yml.
-* `<player>` - The player you want to receive the item, by default it will give the executor the custom item.
+* `<player>` - The player's rank information you want to view.
 
 **Example(s)**:  
 ```
