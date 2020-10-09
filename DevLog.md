@@ -18,7 +18,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 ## Changelog
 
 **Added:**
-* ...
+* Minecraft 1.13 Support
 
 **Fixed:**
 * ...
