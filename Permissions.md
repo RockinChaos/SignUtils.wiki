@@ -61,13 +61,13 @@ Grants access to the updates command.
 **Information**:  
 - [ ] `Given by default`
 ---
-#### `signutils.autoupdate`
+#### `signutils.upgrade`
 **Description**:  
-Grants access to the autoupdate command.
+Grants access to the upgrade command.
 
 **Command(s)**:  
 ```
-/signutils autoupdate
+/signutils upgrade
 ```
 
 **Information**:  
