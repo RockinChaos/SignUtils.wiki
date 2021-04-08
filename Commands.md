@@ -61,12 +61,12 @@ Checks for any available updates for the plugin.
 /signutils updates
 ```
 ---
-#### `/signutils autoupdate`
+#### `/signutils upgrade`
 **Description**:  
 Forces the plugin to update to the latest version if a new version is found, a server restart will be required for changes to take effect.
 
 **Permission(s)**:
-* - [ ] `signutils.autoupdate`
+* - [ ] `signutils.upgrade`
 
 **Example(s)**:  
 ```
