@@ -32,10 +32,6 @@ Currently, the available languages are [English](https://github.com/RockinChaos/
 You can see the SignUtils stats page here; https://bstats.org/plugin/bukkit/SignUtils
 
 
-#### Log-Coloration: true
-> Setting this to false will simply make all text output from SignUtils into console be in simple black and white, rather than the magical colors I have chosen.
-
-
 #### Debugging: false
 > Setting this to true may help identify a bug you found when reporting it to the developer, it creates more detailed logs and outputs in the console window for debugging later on.
 > It is recommended to keep this false unless you are experiencing issues with SignUtils and need help.
@@ -48,8 +44,8 @@ You can see the SignUtils stats page here; https://bstats.org/plugin/bukkit/Sign
 #### Commands-OP: false
 > Setting this to true will require ops to have each commands permissions or signutils.all or signutils.* in order to use each command. Ops will not get each command by default if this is set to true.
 
-> signutils.(reload, updates, autoupdate, create, rank, rank.others) are no longer given to Opped players by default, you will now have to set **Commands-OP** in the config.yml to false to allow ops to get these commands by default (however this is the default selected setting, setting it to true will require ops to be given these permissions).
+> signutils.(reload, updates, upgrade, create, rank, rank.others) are no longer given to Opped players by default, you will now have to set **Commands-OP** in the config.yml to false to allow ops to get these commands by default (however this is the default selected setting, setting it to true will require ops to be given these permissions).
 
 > Keeping this false will allow ops to execute the following commands by default, without permissions.
 
-> signutils.(reload, updates, autoupdate, create, rank, rank.others).
+> signutils.(reload, updates, upgrade, create, rank, rank.others).
