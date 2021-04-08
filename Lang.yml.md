@@ -31,16 +31,16 @@ If you don't want a message to be sent, fully <b>remove</b> it from below or mak
 #### unknownCommand
 > This is the message sent when the executing user did not send a proper plugin command, meaning the command does not exist.
 
-#### noPermission
-> This is the message sent when the executing user is lacking the proper permissions for the plugin command.
-
 #### configReload
 > This is the message sent when the plugin configuration files are successfully reloaded.
 
-#### notPlayer
+#### noPermission
+> This is the message sent when the executing user is lacking the proper permissions for the plugin command.
+
+#### noPlayer
 > This is the message that is sent when the executor is not a player, which means this command is not available for the console window.
 
-#### targetNotFound
+#### noTarget
 > This is the message sent when the `%targetplayer%` does not exist or was misspelled.
 ---
 
