@@ -12,13 +12,13 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-<b>v1.0.1-SNAPSHOT</b>
+<b>v1.0.2-SNAPSHOT</b>
 </p>
 
 ## Changelog
 
 **Added:**
-* Minecraft 1.13 Support
+* ...
 
 **Fixed:**
 * ...
