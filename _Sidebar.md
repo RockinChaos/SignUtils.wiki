@@ -14,5 +14,5 @@
   * [Config.yml](https://github.com/RockinChaos/SignUtils/wiki/Config.yml)
   * [Lang.yml](https://github.com/RockinChaos/SignUtils/wiki/Lang.yml)
 
-[<img src="https://i.imgur.com/ikko9GD.png">](https://github.com/RockinChaos/ItemJoin/wiki)
+[<img src="https://i.imgur.com/McCwBer.png">](https://github.com/RockinChaos/ItemJoin/wiki)
 [<img src="https://i.imgur.com/ZRJcxad.png">](https://github.com/RockinChaos/ItemJoin-Bungee/wiki)
